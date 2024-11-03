@@ -6,3 +6,20 @@ The fashion and cosmetics industries are characterized by rapidly changing trend
 
 # 2. What is a RAG System?
 Retrieval-augmented generation systems are advanced models that enhance the capabilities of generative models by incorporating external knowledge through retrieval mechanisms. In traditional generative models, all knowledge is stored within the model’s parameters, which can lead to limitations in scalability and adaptability. RAG systems address this by retrieving relevant information from external sources, such as databases or the internet, and integrating it into the generation process. This approach allows the model to produce more accurate and contextually relevant outputs, as it can access up-to-date information beyond its training data.
+
+# 3. How Does Multimodal Work?
+Multimodal machine learning integrates and processes information from multiple data modalities—such as text, images, audio, and video—to enhance a model’s understanding and performance. Each modality offers unique insights; for instance, text provides semantic context, while images deliver visual details. By combining these diverse data types, multimodal systems can capture a more comprehensive representation of the information, leading to improved accuracy and robustness in various tasks.
+
+The process begins with the extraction of features from each modality using specialized encoders. For textual data, natural language processing techniques are employed, whereas convolutional neural networks are present abstractly in the back for image data. These encoders transform raw data into structured representations that encapsulate the essential characteristics of each modality. Once features are extracted, the challenge lies in effectively integrating them. This integration can occur at different stages:
+
+- **Early Fusion:** Combines raw data from all modalities before feature extraction, allowing the model to learn joint representations from the outset.
+- **Late Fusion:** Processes each modality independently through separate models and merges their outputs at a later stage, facilitating decision-level integration.
+- **Hybrid Fusion:** Incorporates elements of both early and late fusion, enabling flexibility in how and when modalities are combined.
+
+Advanced techniques, such as attention mechanisms, are often employed to weigh the importance of each modality’s contribution dynamically. This ensures that the model focuses on the most relevant information from each source, enhancing its decision-making capabilities.
+
+In the context of Retrieval Augmented Generation (RAG) systems, multimodal integration is particularly valuable. RAG systems retrieve relevant information from external sources to augment the generation process, improving the quality and relevance of the output. By incorporating multiple modalities, RAG systems can access a richer set of information, leading to more informed and contextually appropriate responses.
+For example, in fashion and cosmetics, a multimodal RAG system can analyze both textual descriptions and visual images of products to generate personalized recommendations or detailed product summaries. This comprehensive approach uses the strengths of each modality, resulting in a more nuanced and effective system.
+
+In summary, multimodal machine learning works by extracting and integrating features from various data types, allowing models to leverage complementary information. This integration enhances the model’s ability to understand complex data, leading to improved performance across a wide range of applications
+
