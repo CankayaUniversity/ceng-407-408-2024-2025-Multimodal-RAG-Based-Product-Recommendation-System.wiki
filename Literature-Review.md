@@ -26,3 +26,41 @@ In summary, multimodal machine learning works by extracting and integrating feat
 ## 3.1. Image + Text Pairs
 In multimodal recommendation systems, image and text pairs are utilized to represent products comprehensively. The textual component may include product descriptions, specifications, and user reviews, while the visual component consists of product images. Combining these modalities allows the system to analyze both the semantic content of the text and the visual features of the images. This dual analysis enables the system to capture nuances such as style, color, and design, which are particularly important in fashion and cosmetics. For example, a user interested in a “red evening dress” would benefit from recommendations that consider both the textual description (“red,” “evening dress”) and the visual appearance of the dress.
 
+## 4. Multimodal RAG Architecture
+Multimodal Retrieval-Augmented Generation (RAG) architectures enhance the capabilities of large language models by integrating information retrieval mechanisms that handle diverse data modalities, such as text and images. This integration enables models to generate more accurate and contextually relevant outputs by leveraging external knowledge sources.
+A typical Multimodal RAG system comprises two primary components:
+- **Retriever:** This component is responsible for fetching relevant information from external databases or knowledge bases. In a multimodal context, the retriever processes various data types, including text and images, to identify pertinent content. For instance, models like CLIP (Contrastive Language-Image Pre-training) are employed to generate embeddings for both textual and visual data, facilitating effective retrieval across modalities. 
+- **Generator:** After retrieval, the generator utilizes the fetched information to produce coherent and contextually enriched responses. Advanced language models such as Llama 3 and Gemini are often used in this role. These models are fine-tuned to handle multimodal inputs, enabling them to generate outputs that seamlessly integrate information from both text and images.
+
+![multimodal-rag-retrieval-pipeline](https://github.com/user-attachments/assets/21240f2a-baaf-422c-8ef0-88d3a25fcc9f)
+
+
+The interaction between these components operates as follows:
+- **Query Processing:** Upon receiving a user query, the system determines the nature of the input, which could be textual, visual, or a combination of both.
+- **Multimodal Retrieval:** The retriever processes the query to extract relevant information from the knowledge base. This involves generating embeddings for the query and comparing them with stored embeddings to identify the most relevant data. For example, CLIP can encode both the query and the knowledge base entries into a shared embedding space, allowing for efficient similarity matching.[2]
+- **Contextual Generation:** The generator then synthesizes the retrieved information to produce a response that is both accurate and contextually appropriate. Models like Llama 3 and Gemini are designed to handle such tasks, leveraging their advanced language understanding capabilities to generate coherent outputs.
+
+This architecture is particularly beneficial in applications like image or product recommendation systems. By processing both textual descriptions and visual content, the system can provide more personalized and relevant recommendations. For instance, in the fashion and cosmetics industry, a Multimodal RAG system can analyze user preferences expressed through text and images to suggest products that align with current trends and individual tastes.
+
+Implementing such systems involves several challenges, including the need for large-scale multimodal datasets, efficient retrieval mechanisms, and the integration of diverse models. However, advancements in models like CLIP, Llama 3, Gemini, and GPT-4 have significantly contributed to overcoming these challenges, leading to more sophisticated and effective Multimodal RAG systems.
+
+In summary, Multimodal RAG architectures represent a significant advancement in AI, enabling systems to process and generate information across multiple modalities. By using models like CLIP for retrieval and Llama 3 or Gemini for generation, these systems can provide more accurate, contextually relevant, and personalized outputs, particularly in domains such as fashion and cosmetics.
+
+**Detailed Steps in Multimodal RAG:**
+1. **User Query (Text + Image):** The process begins when a user submits a query using text, an image, or both. In a fashion use case, a user might submit an image of an outfit with a query like, “Show me similar styles for this outfit.”
+2. **Text and Image Embeddings:** Both the text and image are passed through encoders (e.g., CLIP). The text is processed by a Transformer-based text encoder, while the image goes through an image encoder (Vision Transformer). Both outputs are projected into the same shared embedding space.
+3. **Multimodal Fusion:** The text and image embeddings are fused into a single query embedding, which combines information from both modalities. This fusion may be done via concatenation or attention-based mechanisms, allowing the system to fully capture the intent of the user’s multimodal query.
+4. **Retrieve Relevant Data (from Image and Text Databases):** The fused query embedding is used to search a database that stores both text and image embeddings. The database retrieves images (e.g., visuals of outfits) and relevant text information, such as descriptions, metadata, or reviews.
+5. **Combine Retrieved Data (Text + Images):** Once relevant data is retrieved, it combines both image and text data to generate a richer response. For example, a fashion recommendation system might return images of matching outfits along with style suggestions.
+6. **Generate Response (Text Output):** The retrieved data is fed into a generative model like GPT-4 to create a conversational response. For instance, the system might return, “Here are accessories that would go well with your red dress: a pair of black heels and a silver necklace.”
+
+**Text/Image Embeddings - Encoders:**
+Encoders are neural network models designed to transform input data into fixed-size vectors, known as embeddings, which capture the semantic meaning of the input.
+- **Text Encoders:** These models process textual data to generate embeddings that represent the semantic content of the text. Transformer-based models, such as BERT or the text encoder component of CLIP, are commonly used. They analyze the input text, capturing contextual information and relationships between words to produce meaningful embeddings.
+ - **Image Encoders:** These models process visual data to generate embeddings that capture the semantic content of images. Convolutional Neural Networks (CNNs) or Vision Transformers (ViTs) are typically employed. They analyze the visual features of the image, such as shapes, colors, and textures, to produce embeddings that represent the image’s content.
+
+In the context of Multimodal RAG, models like CLIP are utilized to generate embeddings for both text and images. CLIP employs a contrastive learning approach, training the model to align text and image embeddings in a shared space. This alignment enables the system to effectively retrieve and integrate information across modalities, enhancing the generation of contextually relevant responses.
+
+
+
+
