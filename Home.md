@@ -20,4 +20,5 @@ This project aims to develop an AI-based fashion design system that replicates t
 # Contents
 
 - ## [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-AI-Driven-Fashion-Designer/wiki/Ceng-407-Project-Work-Plan)
+- ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-AI-Driven-Fashion-Designer/wiki/Literature-Review)
 
