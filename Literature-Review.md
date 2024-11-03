@@ -23,3 +23,6 @@ For example, in fashion and cosmetics, a multimodal RAG system can analyze both 
 
 In summary, multimodal machine learning works by extracting and integrating features from various data types, allowing models to leverage complementary information. This integration enhances the model’s ability to understand complex data, leading to improved performance across a wide range of applications
 
+## 3.1. Image + Text Pairs
+In multimodal recommendation systems, image and text pairs are utilized to represent products comprehensively. The textual component may include product descriptions, specifications, and user reviews, while the visual component consists of product images. Combining these modalities allows the system to analyze both the semantic content of the text and the visual features of the images. This dual analysis enables the system to capture nuances such as style, color, and design, which are particularly important in fashion and cosmetics. For example, a user interested in a “red evening dress” would benefit from recommendations that consider both the textual description (“red,” “evening dress”) and the visual appearance of the dress.
+
