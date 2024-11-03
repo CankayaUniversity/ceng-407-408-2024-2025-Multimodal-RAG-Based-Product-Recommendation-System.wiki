@@ -102,4 +102,53 @@ Deploying Multimodal Retrieval-Augmented Generation systems, especially in domai
    - Challenge: Users expect quick responses, making latency a critical factor.
    - Solution: Optimize retrieval algorithms and implement efficient caching mechanisms to reduce response times. Employing asynchronous processing can further enhance system responsiveness.
 
+# 7. Top Papers in Multimodal Retrieval-Augmented Generation and Recommendation
+The integration of multimodal data into retrieval-augmented generation systems has been a focus of recent research. Below are ten papers that have significantly advanced this field:
+ 1. “MuRAG: Multimodal Retrieval-Augmented Generator for Open Question Answering over Images and Text”
+
+Authors: Wenhu Chen, Hexiang Hu, Xi Chen, Pat Verga, William W. Cohen
+
+Summary: This paper introduces MuRAG, a model that enhances language generation by accessing an external multimodal memory comprising images and text. Pre-trained on large-scale image-text and text-only datasets, MuRAG demonstrates state-of-the-art performance in open-domain question-answering tasks requiring multimodal reasoning. [3]
+
+ 2. “Retrieving Multimodal Information for Augmented Generation: A Survey”
+
+Authors: Ruochen Zhao, Hailin Chen, Weishi Wang, et al.
+
+Summary: This comprehensive survey reviews methods that assist generative models by retrieving multimodal knowledge, including images, code, tables, graphs, and audio. It discusses the applications, challenges, and future directions of multimodal retrieval-augmented generation. [4]
+
+3. “Retrieval-Augmented Multimodal Language Modeling”
+
+
+Authors: Michihiro Yasunaga, Armen Aghajanyan, Weijia Shi, et al.
+
+Summary: The authors propose a retrieval-augmented multimodal model that enables a base multimodal model to refer to relevant text and images fetched from external memory. This approach enhances text-to-image and image-to-text generation tasks. [5]
+
+4. “MLLM Is a Strong Reranker: Advancing Multimodal Retrieval-Augmented Generation via Knowledge-Enhanced Reranking and Noise-Injected Training”
+
+
+Authors: Zhanpeng Chen, Chengjin Xu, Yiyan Qi, Jian Guo
+
+Summary: This paper presents a framework that improves multimodal retrieval-augmented generation by incorporating knowledge-enhanced reranking and noise-injected training, leading to more robust and accurate multimodal generation. [6]
+	
+5. “I Want This Product but Different: Multimodal Retrieval with Synthetic Query Expansion”
+
+Authors: Ivona Tautkute, Tomasz Trzcinski
+
+Summary: The authors address the problem of media retrieval using multimodal queries by proposing a framework that expands the query with a synthetically 
+generated image, capturing semantic information from both image and text inputs. [7]
+
+6. “MuRAR: A Simple and Effective Multimodal Retrieval and Answer Refinement Framework for Multimodal Question Answering”
+
+Authors: Zhengyuan Zhu, Daniel Lee, Hong Zhang, et al.
+
+Summary: MuRAR enhances text-based answers by retrieving relevant multimodal data and refining responses to create coherent multimodal answers, demonstrating improved performance in multimodal question-answering tasks. [8]
+
+7. “Retrieving Multimodal Information for Augmented Generation: A Survey”
+
+Authors: Ruochen Zhao, Hailin Chen, Weishi Wang, et al.
+
+Summary: This survey provides an in-depth review of methods that assist generative models by retrieving multimodal knowledge, and discussing their applications and future directions. [9]
+
+
+
 
