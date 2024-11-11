@@ -37,7 +37,7 @@ A typical Multimodal RAG system comprises two primary components:
 
 The interaction between these components operates as follows:
 - **Query Processing:** Upon receiving a user query, the system determines the nature of the input, which could be textual, visual, or a combination of both.
-- **Multimodal Retrieval:** The retriever processes the query to extract relevant information from the knowledge base. This involves generating embeddings for the query and comparing them with stored embeddings to identify the most relevant data. For example, CLIP can encode both the query and the knowledge base entries into a shared embedding space, allowing for efficient similarity matching.[[2]](#References)
+- **Multimodal Retrieval:** The retriever processes the query to extract relevant information from the knowledge base. This involves generating embeddings for the query and comparing them with stored embeddings to identify the most relevant data. For example, CLIP can encode both the query and the knowledge base entries into a shared embedding space, allowing for efficient similarity matching.[[1]](#References)
 - **Contextual Generation:** The generator then synthesizes the retrieved information to produce a response that is both accurate and contextually appropriate. Models like Llama 3 and Gemini are designed to handle such tasks, leveraging their advanced language understanding capabilities to generate coherent outputs.
 
 This architecture is particularly beneficial in applications like image or product recommendation systems. By processing both textual descriptions and visual content, the system can provide more personalized and relevant recommendations. For instance, in the fashion and cosmetics industry, a Multimodal RAG system can analyze user preferences expressed through text and images to suggest products that align with current trends and individual tastes.
@@ -108,62 +108,62 @@ The integration of multimodal data into retrieval-augmented generation systems h
 
 Authors: Wenhu Chen, Hexiang Hu, Xi Chen, Pat Verga, William W. Cohen
 
-Summary: This paper introduces MuRAG, a model that enhances language generation by accessing an external multimodal memory comprising images and text. Pre-trained on large-scale image-text and text-only datasets, MuRAG demonstrates state-of-the-art performance in open-domain question-answering tasks requiring multimodal reasoning. [[3]](#References)
+Summary: This paper introduces MuRAG, a model that enhances language generation by accessing an external multimodal memory comprising images and text. Pre-trained on large-scale image-text and text-only datasets, MuRAG demonstrates state-of-the-art performance in open-domain question-answering tasks requiring multimodal reasoning. [[2]](#References)
 
  2. “Retrieving Multimodal Information for Augmented Generation: A Survey”
 
 Authors: Ruochen Zhao, Hailin Chen, Weishi Wang, et al.
 
-Summary: This comprehensive survey reviews methods that assist generative models by retrieving multimodal knowledge, including images, code, tables, graphs, and audio. It discusses the applications, challenges, and future directions of multimodal retrieval-augmented generation. [[4]](#References)
+Summary: This comprehensive survey reviews methods that assist generative models by retrieving multimodal knowledge, including images, code, tables, graphs, and audio. It discusses the applications, challenges, and future directions of multimodal retrieval-augmented generation. [[3]](#References)
 
 3. “Retrieval-Augmented Multimodal Language Modeling”
 
 
 Authors: Michihiro Yasunaga, Armen Aghajanyan, Weijia Shi, et al.
 
-Summary: The authors propose a retrieval-augmented multimodal model that enables a base multimodal model to refer to relevant text and images fetched from external memory. This approach enhances text-to-image and image-to-text generation tasks. [[5]](#References)
+Summary: The authors propose a retrieval-augmented multimodal model that enables a base multimodal model to refer to relevant text and images fetched from external memory. This approach enhances text-to-image and image-to-text generation tasks. [[4]](#References)
 
 4. “MLLM Is a Strong Reranker: Advancing Multimodal Retrieval-Augmented Generation via Knowledge-Enhanced Reranking and Noise-Injected Training”
 
 
 Authors: Zhanpeng Chen, Chengjin Xu, Yiyan Qi, Jian Guo
 
-Summary: This paper presents a framework that improves multimodal retrieval-augmented generation by incorporating knowledge-enhanced reranking and noise-injected training, leading to more robust and accurate multimodal generation. [[6]](#References)
+Summary: This paper presents a framework that improves multimodal retrieval-augmented generation by incorporating knowledge-enhanced reranking and noise-injected training, leading to more robust and accurate multimodal generation. [[5]](#References)
 	
 5. “I Want This Product but Different: Multimodal Retrieval with Synthetic Query Expansion”
 
 Authors: Ivona Tautkute, Tomasz Trzcinski
 
 Summary: The authors address the problem of media retrieval using multimodal queries by proposing a framework that expands the query with a synthetically 
-generated image, capturing semantic information from both image and text inputs. [[7]](#References)
+generated image, capturing semantic information from both image and text inputs. [[6]](#References)
 
 6. “MuRAR: A Simple and Effective Multimodal Retrieval and Answer Refinement Framework for Multimodal Question Answering”
 
 Authors: Zhengyuan Zhu, Daniel Lee, Hong Zhang, et al.
 
-Summary: MuRAR enhances text-based answers by retrieving relevant multimodal data and refining responses to create coherent multimodal answers, demonstrating improved performance in multimodal question-answering tasks. [[8]](#References)
+Summary: MuRAR enhances text-based answers by retrieving relevant multimodal data and refining responses to create coherent multimodal answers, demonstrating improved performance in multimodal question-answering tasks. [[7]](#References)
 
 7. “Retrieving Multimodal Information for Augmented Generation: A Survey”
 
 Authors: Ruochen Zhao, Hailin Chen, Weishi Wang, et al.
 
-Summary: This survey provides an in-depth review of methods that assist generative models by retrieving multimodal knowledge, and discussing their applications and future directions. [[9]](#References)
+Summary: This survey provides an in-depth review of methods that assist generative models by retrieving multimodal knowledge, and discussing their applications and future directions. [[8]](#References)
 
 
 # 8. Similar Systems
 In the domains of fashion and cosmetics, several systems have been developed to provide personalized recommendations by integrating user preferences and multimodal data. However, most existing solutions focus on either fashion or cosmetics individually, rather than combining both to deliver a unified, user-specific experience.
 
 1. Fashion Personalization Systems:
-   - Intelistyle: This platform offers personalized fashion recommendations by analyzing user preferences and current trends. It utilizes AI to suggest outfits and styles tailored to individual tastes. [[10]](#References)
+   - Intelistyle: This platform offers personalized fashion recommendations by analyzing user preferences and current trends. It utilizes AI to suggest outfits and styles tailored to individual tastes. [[9]](#References)
    - The Iconic: An online retailer that combines AI technology with fashion and beauty, offering personalized recommendations to enhance user experience
-[[11]](#References)
+[[10]](#References)
 
 2. Cosmetic Personalization Systems:
-   - Perfect Corp: Known for its AI and AR solutions, Perfect Corp collaborates with beauty brands to provide personalized product recommendations and virtual try-on experiences. [[12]](#References)
-   - Formulate: A personalized haircare brand that creates customized products based on individual hair needs and preferences. [[13]](#References)
+   - Perfect Corp: Known for its AI and AR solutions, Perfect Corp collaborates with beauty brands to provide personalized product recommendations and virtual try-on experiences. [[11]](#References)
+   - Formulate: A personalized haircare brand that creates customized products based on individual hair needs and preferences. [[12]](#References)
 
 3. Integrated Fashion and Cosmetic Systems:
-   - While some platforms offer both fashion and cosmetic products, they often treat these categories separately without a cohesive integration. For instance, CoverGirl’s flagship store provides personalized makeup try-on experiences but does not integrate fashion recommendations. [[14]](#References)
+   - While some platforms offer both fashion and cosmetic products, they often treat these categories separately without a cohesive integration. For instance, CoverGirl’s flagship store provides personalized makeup try-on experiences but does not integrate fashion recommendations. [[13]](#References)
 
 4. Our Approach:
 Our system differentiates itself by seamlessly combining fashion and cosmetic recommendations into a single, cohesive output. By analyzing user inputs and preferences, we provide tailored suggestions that encompass both clothing and beauty products, ensuring a harmonious and personalized ensemble. This integrated approach enhances user satisfaction by delivering comprehensive recommendations that align with individual styles and preferences.
@@ -182,31 +182,29 @@ In summary, the evolution of multimodal RAG systems, supported by advanced model
 # References
 [1] https://developer.nvidia.com/blog/an-easy-introduction-to-multimodal-retrieval-augmented-generation/
 
-[2] https://developer.nvidia.com/blog/an-easy-introduction-to-multimodal-retrieval-augmented-generation/
+[2] https://arxiv.org/abs/2210.02928
 
-[3] https://arxiv.org/abs/2210.02928
+[3] https://arxiv.org/abs/2303.10868
 
-[4] https://arxiv.org/abs/2303.10868
+[4] https://arxiv.org/abs/2211.12561
 
-[5] https://arxiv.org/abs/2211.12561
+[5] https://arxiv.org/abs/2407.21439
 
-[6] https://arxiv.org/abs/2407.21439
+[6] https://arxiv.org/abs/2102.08871
 
-[7] https://arxiv.org/abs/2102.08871
+[7] https://arxiv.org/abs/2408.08521
 
-[8] https://arxiv.org/abs/2408.08521
+[8] https://arxiv.org/pdf/2303.10868
 
-[9] https://arxiv.org/pdf/2303.10868
+[9] https://www.intelistyle.com/fashion-personalisation-the-ultimate-guide/
 
-[10] https://www.intelistyle.com/fashion-personalisation-the-ultimate-guide/
+[10] https://www.perfectcorp.com/business/blog/makeup/top-10-ai-powered-cosmetic-websites-and-online-stores
 
-[11] https://www.perfectcorp.com/business/blog/makeup/top-10-ai-powered-cosmetic-websites-and-online-stores
+[11] https://www.cosmeticsdesign-asia.com/Article/2022/09/08/ai-powered-personalised-beauty-brands-investing-in-ai-and-ar-are-growing-in-double-digits
 
-[12] https://www.cosmeticsdesign-asia.com/Article/2022/09/08/ai-powered-personalised-beauty-brands-investing-in-ai-and-ar-are-growing-in-double-digits
+[12] https://nypost.com/article/formulate-personalized-shampoo-hair-care-review/?utm_source=chatgpt.com
 
-[13] https://nypost.com/article/formulate-personalized-shampoo-hair-care-review/?utm_source=chatgpt.com
-
-[14] https://www.intelistyle.com/top-12-examples-of-fashion-personalisation/
+[13] https://www.intelistyle.com/top-12-examples-of-fashion-personalisation/
 
 
 
