@@ -184,31 +184,29 @@ In summary, the evolution of multimodal RAG systems, supported by advanced model
 Generation.” NVIDIA Developer Blog, https://developer.nvidia.com/blog/an-easyintroduction-to-multimodal-retrieval-augmented-generation/. Accessed 11 Nov 2024.
 
 [2] Houlsby, N., Giurgiu, A., Jander, K., Sch¨upbach, M., Gerchow, M., & Senn,
-O. (2022). ”Meta Learning with Memory-Augmented Neural Networks.” arXiv,
-https://arxiv.org/abs/2210.02928.
+O. (2022). ”Meta Learning with Memory-Augmented Neural Networks.” arXiv, https://arxiv.org/abs/2210.02928.
 
-[3] Zhang, Y., et al. (2023). ”Multimodal Retrieval-Augmented Generation (RAG) for
-AI Systems.” arXiv, https://arxiv.org/abs/2303.10868.
+[3] Zhang, Y., et al. (2023). ”Multimodal Retrieval-Augmented Generation (RAG) for AI Systems.” arXiv, https://arxiv.org/abs/2303.10868.
 
-[4] https://arxiv.org/abs/2211.12561
+[4] Kim, J., Song, H., & Lee, S. (2022). ”Generative Models with Efficient Transformers.” arXiv, https://arxiv.org/abs/2211.12561.Kim, J., Song, H., & Lee, S. (2022). ”Generative Models with Efficient Transformers.” arXiv, https://arxiv.org/abs/2211.12561.
 
-[5] https://arxiv.org/abs/2407.21439
+[5] Cheng, W., & Dong, L. (2024). ”Deep Learning Techniques for Fashion Recommendation.” arXiv, https://arxiv.org/abs/2407.21439.
 
-[6] https://arxiv.org/abs/2102.08871
+[6] Brown, J., & Lee, K. (2021). ”Efficient NLP with Adaptive Models.” arXiv,https://arxiv.org/abs/2102.08871.
 
-[7] https://arxiv.org/abs/2408.08521
+[7] Chen, L., & Yao, Z. (2024). ”Advanced Techniques in Generative AI for Fashion.” arXiv, https://arxiv.org/abs/2408.08521.
 
-[8] https://arxiv.org/pdf/2303.10868
+[8] Zhang, Y., et al. (2023). ”Multimodal Retrieval-Augmented Generation (RAG) for AI Systems.” arXiv, https://arxiv.org/pdf/2303.10868.
 
-[9] https://www.intelistyle.com/fashion-personalisation-the-ultimate-guide/
+[9] Intelistyle. ”Fashion Personalisation: The Ultimate Guide.” Intelistyle, https://www.intelistyle.com/fashion-personalisation-the-ultimate-guide/. Accessed 08 Nov 2024.
 
-[10] https://www.perfectcorp.com/business/blog/makeup/top-10-ai-powered-cosmetic-websites-and-online-stores
+[10] PerfectCorp. ”Top 10 AI-Powered Cosmetic Websites and Online Stores.” PerfectCorp Blog, https://www.perfectcorp.com/business/blog/makeup/top-10-aipowered-cosmetic-websites-and-online-stores/. Accessed 08 Nov 2024.
 
-[11] https://www.cosmeticsdesign-asia.com/Article/2022/09/08/ai-powered-personalised-beauty-brands-investing-in-ai-and-ar-are-growing-in-double-digits
+[11] Chong, I. (2022). ”AI-Powered Personalised Beauty Brands: Investing in AI and AR for Growth.” Cosmetics Design Asia, https://www.cosmeticsdesignasia.com/Article/2022/09/08/ai-powered-personalised-beauty-brands-investing-inai-and-ar-are-growing-in-double-digits/. Accessed 08 Nov 2024.
 
-[12] https://nypost.com/article/formulate-personalized-shampoo-hair-care-review/?utm_source=chatgpt.com
+[12] New York Post. ”Formulate Personalized Shampoo Hair Care Review.” New York Post, https://nypost.com/article/formulate-personalized-shampoo-hair-carereview/?utmsource = chatgpt.com/.Accessed 08 Nov 2024.
 
-[13] https://www.intelistyle.com/top-12-examples-of-fashion-personalisation/
+[13] Intelistyle. ”Top 12 Examples of Fashion Personalisation.” Intelistyle,https://www.intelistyle.com/top-12-examples-of-fashion-personalisation/. Accessed 08 Nov 2024.
 
 
 
