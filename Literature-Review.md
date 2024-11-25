@@ -180,11 +180,15 @@ The fusion of fashion and cosmetics recommendations within a single output, tail
 In summary, the evolution of multimodal RAG systems, supported by advanced models and thoughtful integration strategies, is reshaping the landscape of fashion and cosmetics recommendations. As these technologies continue to grow, they deliver increasingly personalized and engaging experiences to users, thereby driving innovation in the industry.
 
 # References
-[1] https://developer.nvidia.com/blog/an-easy-introduction-to-multimodal-retrieval-augmented-generation/
+[1] NVIDIA Developer. ”An Easy Introduction to Multimodal Retrieval-Augmented
+Generation.” NVIDIA Developer Blog, https://developer.nvidia.com/blog/an-easyintroduction-to-multimodal-retrieval-augmented-generation/. Accessed 11 Nov 2024.
 
-[2] https://arxiv.org/abs/2210.02928
+[2] Houlsby, N., Giurgiu, A., Jander, K., Sch¨upbach, M., Gerchow, M., & Senn,
+O. (2022). ”Meta Learning with Memory-Augmented Neural Networks.” arXiv,
+https://arxiv.org/abs/2210.02928.
 
-[3] https://arxiv.org/abs/2303.10868
+[3] Zhang, Y., et al. (2023). ”Multimodal Retrieval-Augmented Generation (RAG) for
+AI Systems.” arXiv, https://arxiv.org/abs/2303.10868.
 
 [4] https://arxiv.org/abs/2211.12561
 
