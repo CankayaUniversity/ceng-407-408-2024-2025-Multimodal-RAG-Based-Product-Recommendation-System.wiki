@@ -1,5 +1,8 @@
-# Welcome to AI Driven Fashion Designer Wiki Page
-This project aims to develop an AI-based fashion design system that replicates the creative process of designers by integrating Multimodal Retrieval-Augmented Generation (RAG) systems and Large Language Models (LLMs) to create personalized fashion designs from visual and textual data. The system features a React frontend and Flask backend, allowing users to interact with the AI, which tailors commercially viable outfit suggestions based on user profiles, trends, and fashion data.
+# Welcome to Multimodal RAG-Based Product Recommendation System Wiki Page
+This project focuses on developing a Multimodal Retrieval-Augmented Generation (RAG) system for personalized recommendations in the
+fashion and cosmetics domains. The system integrates advanced AI techniques, including LLMs (Large Language Models) and multimodal
+embeddings, to suggest eco-friendly and trending products based on user preferences. By combining textual descriptions, product images,
+sustainability certifications, and trend data, the system creates a comprehensive, user-driven recommendation platform.
 <br>
 
 ## Team Members
@@ -19,6 +22,6 @@ This project aims to develop an AI-based fashion design system that replicates t
 
 # Contents
 
-- ## [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-AI-Driven-Fashion-Designer/wiki/Ceng-407-Project-Work-Plan)
-- ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-AI-Driven-Fashion-Designer/wiki/Literature-Review)
+- ## [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Ceng-407-Project-Work-Plan)
+- ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Literature-Review)
 
