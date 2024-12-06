@@ -401,12 +401,12 @@ certifications. |
 ### 4.2 Functional Modeling (DFD)
 
 #### 4.1 Data Flow Diagrams
-#### 4.1.1 Level - 0 Diagram (Context Diagram)
+#### 4.2.1 Level - 0 Data Flow Diagram (Context Diagram)
 |![dfd-0](https://github.com/user-attachments/assets/3cbfd3c2-c4b6-4f5f-aedf-adabce1219c9)|
 |:--:| 
 | **Figure 2:** Level-0 Data Flow Diagram(Context Diagram) |
 
-#### 4.1.2 Level - 1 Diagram 
+#### 4.2.2 Level - 1 Data Flow Diagram
 |![dfd-1](https://github.com/user-attachments/assets/11e0e456-1f24-42b1-a16c-f6773ccc3c4a)|
 |:--:| 
 |**Figure 3:** Level-1 Data Flow Diagram |
