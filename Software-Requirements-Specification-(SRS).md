@@ -398,9 +398,7 @@ certifications. |
 |                          | 2. Errors in data retrieval or processing.                |
 | **Related Use Cases**    | Search and Filter Options (UC7), Product Comparison (UC9) |
 
-### 4.2 Functional Modeling (DFD)
-
-#### 4.1 Data Flow Diagrams
+### 4.2 Functional Modeling and Data Flow Diagrams (DFD)
 #### 4.2.1 Level - 0 Data Flow Diagram (Context Diagram)
 |![dfd-0](https://github.com/user-attachments/assets/3cbfd3c2-c4b6-4f5f-aedf-adabce1219c9)|
 |:--:| 
