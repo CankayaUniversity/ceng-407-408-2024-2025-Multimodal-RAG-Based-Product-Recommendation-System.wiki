@@ -216,7 +216,7 @@ The three layers communicate through REST APIs and database queries to facilitat
 | **Figure 15:** User Interface of Trending Page |
 
 
-## REFERENCES
+## 5. REFERENCES
 
 [1] GeeksforGeeks. "Unified Modeling Language (UML) - Activity Diagrams." GeeksforGeeks, 2024. [Online]. Available: https://www.geeksforgeeks.org/unified-modeling-language-uml-activity-diagrams/. [Accessed: Dec. 20, 2024].
 
