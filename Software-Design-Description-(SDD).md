@@ -28,3 +28,106 @@ The system consists of several core components, including a user-friendly fronte
 The architecture ensures high performance and scalability, allowing it to handle multiple user interactions and complex recommendation queries simultaneously. Users can explore recommendations through features like search and filter options, sustainability insights, and product comparisons, all of which are accessible via a seamless web interface. Furthermore, the system integrates ethical AI principles, such as bias mitigation and transparent decision-making, to enhance user trust and satisfaction.
 
 By combining cutting-edge AI technologies, multimodal data handling, and user-centric design, this system aims to bridge the gap in sustainable and personalized recommendations, setting a benchmark in the fashion and cosmetics industry.
+
+## 3. SYSTEM DESIGN
+
+### 3.1 Architectural Design
+The architecture of the Multimodal RAG-Based Product Recommendation System follows a layered three-tier design, ensuring modularity, scalability, and separation of concerns. The system is divided into three primary layers: Presentation Layer, Application Layer, and Data Layer. Each layer has different roles and interacts with the other layers to provide a seamless user experience.
+
+#### 3.1.1 Layered Architecture
+The layered architecture is a design pattern that separates the system into distinct, interconnected layers, where each layer is responsible for a specific aspect of the application. This architectural style promotes modularity, scalability, and maintainability by organizing components based on their functionality, allowing for independent development and testing.
+
+In the context of our Multimodal RAG-Based Product Recommendation System, the layered architecture enables clear separation of user interactions, business logic, and data management. This separation ensures that changes made to one layer, do not disrupt the entire system, thereby reducing the risk of cascading failures.
+
+We chose this architecture because it aligns with industry best practices for AI-driven web applications and effectively supports the processing and storage needs required for multimodal product recommendation systems. The clear division of responsibilities allows our development team to manage different system components simultaneously, increasing productivity and reducing development time.
+
+#### 3.1.2 Key Components
+Our project’s layered architecture consists of three primary layers, each fulfilling a distinct role within the system. These layers interact to deliver personalized recommendations, manage user data, and ensure the system operates efficiently. Components include:
+
+ 1. **Presentation Layer:** This layer manages user interaction and visualization. Built with React, it captures user inputs and displays real-time recommendations, product comparisons, and sustainability data.
+ 2. **Application Layer:** The core processing unit, implemented in Flask, handles business logic, API requests, and AI model integration. This layer processes user inputs, manages sessions, and communicates with external AI services to generate recommendations.
+ 3. **Data Layer:** Responsible for data storage and retrieval, this layer uses a database for structured data (user profiles, logs) and a vector database for vector embeddings. It ensures fast and scalable storage of product embeddings, allowing efficient search and recommendation generation.
+
+#### 3.1.3 Benefits of Layered Architecture
+
+- **Modularity:** Each layer can be updated or replaced without affecting the entire system.
+- **Scalability:** Layers can scale independently based on demand, ensuring optimal performance even during peak usage.
+- **Security:** Sensitive user data is isolated in the Data Layer, enhancing security and preventing unauthorized access.
+- **Maintainability:** Clear separation of concerns simplifies debugging and system enhancements.
+- **Flexibility:** New features or external services can be integrated into specific layers, ensuring adaptability.
+
+### 3.2 Decomposition Description
+The Multimodal RAG-Based Product Recommendation System is designed using a modular three-tier architecture, with each layer handling distinct responsibilities. This decomposition ensures the system's scalability, maintainability, and flexibility. By dividing the system into functional layers Presentation Layer, Application Layer, and Data Layer the design allows for independent development and enhancement of each component, promoting efficient workflows and easier debugging. 
+
+#### 3.2.1 Presentation Layer
+The Presentation Layer acts as the user interface for the system, handling all interactions between the user and the application. It is responsible for capturing user inputs, displaying product recommendations, and visualizing real-time data, making it the most visible part of the architecture.
+
+- **Responsibilities:**
+   - Collects and processes user inputs such as login credentials, search queries, filter options, and profile settings.
+   - Displays interactive data, including product recommendations, trend insights, and sustainability details.
+   - Provides responsive and intuitive user interfaces that can adapt to different web browsers.
+   - Implements dynamic components using React, allowing for real-time updates without reloading the page.
+   - Facilitates secure communication with the backend via REST APIs for retrieving or submitting data.
+   - Ensures accessibility across browsers (Chrome, Safari, Firefox) for wider usability.
+
+- **Key Features:**
+   - **Authentication and Authorization:** Login and registration interfaces ensure secure access to personalized recommendations.
+   - **Recommendation Visualization:** Dynamic product recommendations are displayed with detailed trend analysis.
+   - **Search and Filter:** Users can search products using multi-criteria filters (e.g., price, sustainability).
+   - **Responsive Design:** Ensures seamless experiences across browsers and screen sizes. 
+
+#### 3.2.2 Application Layer
+The Application Layer is the core processing engine, managing the system's business logic and orchestrating data flow between the Presentation Layer and Data Layer. It handles AI model integration, user requests, and recommendation generation through advanced retrieval-augmented generation (RAG) techniques.
+
+- **Responsibilities:**
+   - Processes user requests, manages product searches and generates personalized recommendations.
+   - Hosts the Multimodal RAG framework, which combines text and image embeddings to enhance recommendation accuracy.
+   - Communicates with external AI services (e.g., OpenAI, Gemini, Hugging Face) to retrieve embeddings and analyze product trends.
+   - Manages user sessions, handles profile data, and updates product preferences based on real-time interactions.
+   - Implements Flask as the primary backend framework for creating and managing API endpoints.
+   - Facilitates interaction with external APIs to fetch data, analyze trends, and generate personalized recommendations.
+   - Incorporates error handling mechanisms to ensure system reliability and fallback solutions for API failures. 
+
+- **Key Features:**
+  - **AI Model Integration:** Seamless integration with LLaMA, OpenAI CLIP, and Gemini for advanced product recommendations.
+  - **Real-Time Recommendations:** Continuously updates recommendations based on user interactions and external trend data.
+  - **Trend Monitoring:** Aggregates product trend data from APIs and processes it through multimodal embeddings.
+  - **Security Measures:** Implements user authentication and session management.
+
+#### 3.2.3 Data Layer
+The Data Layer manages the storage, retrieval, and processing of all system data, including user profiles, embeddings, and product metadata. This layer plays a critical role in ensuring the system’s responsiveness and scalability.
+
+- **Responsibilities:**
+   - Stores structured data such as user preferences, product information, and recommendation history.
+   - Manages high-dimensional embedding data for product recommendations using vector databases.
+   - Aggregates and stores trend data, sustainability certifications, and product details from external sources.
+   - Provides efficient data indexing and retrieval for fast recommendation generation.
+   - Maintains logs of user interactions to improve the accuracy of future recommendations. 
+
+- **Key Features:**
+   - **Relational Database:** Stores essential user and product data, providing structured, fast retrieval.
+   - **Vector Database:** Manages embeddings for similarity searches and efficient product matching.
+   - **Metadata Storage:** Aggregates and stores external data, such as sustainability ratings, product reviews, and sales trends.
+   - **Data Caching:** Frequently accessed data is cached to reduce latency and improve response times.
+
+#### 3.2.4 External AI Services
+To enhance the system's recommendation capabilities, the Application Layer integrates with external AI services that provide embedding generation, large language model (LLM) processing, and multimodal data analysis.
+
+- **Services Possible to Use:**
+   - **OpenAI (CLIP, GPT):** Generates embeddings for text and image data to facilitate advanced product matching.
+   - **Gemini API (Google):** Retrieves up-to-date product trends and sustainability data.
+   - **Hugging Face API:** Provides pre-trained models for natural language processing (NLP) and sentiment analysis.
+   - **LLaMA (Meta AI):** Enhances text-based recommendations through LLM capabilities.
+
+#### 3.2.5 Communication Between Layers
+The three layers communicate through REST APIs and database queries to facilitate data exchange. This modular design ensures that updates to one layer do not disrupt the others.
+
+- **Presentation Layer to Application Layer:** RESTful API endpoints handle data requests and responses.
+- **Application Layer to Data Layer:** SQL queries and embedding lookups manage interactions with relational and vector databases.
+- **Application Layer to External Services:** API calls to AI services fetch embeddings and process large-scale product data.
+
+
+
+
+
+
