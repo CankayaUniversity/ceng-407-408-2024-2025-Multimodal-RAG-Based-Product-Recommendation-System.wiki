@@ -127,6 +127,38 @@ The three layers communicate through REST APIs and database queries to facilitat
 - **Application Layer to External Services:** API calls to AI services fetch embeddings and process large-scale product data.
 
 
+### 3.3 System Modeling
+
+#### 3.3.1 Activity Diagrams
+
+##### 3.3.1.1 Use Case 2: Personalized and Interactive Recommendation Generation Activity Diagram
+
+##### 3.3.1.2 Use Case 3: Trends Review Activity Diagram
+
+##### 3.3.1.3 Use Case 7: Search and Filter Options Activity Diagram
+
+##### 3.3.1.4 Use Case 9: Product Comparison Activity Diagram
+
+
+
+#### 3.3.2 Sequence Diagrams
+
+##### 3.3.2.1 Use Case 2: Personalized and Interactive Recommendation Generation Sequence Diagram
+
+##### 3.3.2.2 Use Case 3: Trends Review Sequence Diagram
+
+##### 3.3.2.3 Use Case 7: Search and Filter Options Sequence Diagram
+
+##### 3.3.2.4 Use Case 9: Product Comparison Sequence Diagram
+
+
+
+
+## 4. USER INTERFACE DESIGN
+
+
+
+
 
 
 
