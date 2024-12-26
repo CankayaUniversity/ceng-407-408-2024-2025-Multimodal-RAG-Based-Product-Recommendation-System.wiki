@@ -179,7 +179,19 @@ The three layers communicate through REST APIs and database queries to facilitat
 ## 4. USER INTERFACE DESIGN
 
 
+## REFERENCES
 
+[1] GeeksforGeeks, "Unified Modeling Language (UML) - Activity Diagrams," Available: https://www.geeksforgeeks.org/unified-modeling-language-uml-activity-diagrams/. [Accessed: 20-Dec-2024].
+
+[2] GeeksforGeeks, "Unified Modeling Language (UML) - Sequence Diagrams," Available: https://www.geeksforgeeks.org/unified-modeling-language-uml-sequence-diagrams/. [Accessed: 20-Dec-2024].
+
+[3] Figma, "UI Design Principles," Available: https://www.figma.com/resource-library/ui-design-principles/. [Accessed: 23-Dec-2024].
+
+[4] GeeksforGeeks, "Design Patterns - Architecture," Available: https://www.geeksforgeeks.org/design-patterns-architecture/. [Accessed: 21-Dec-2024].
+
+[5] P. Walpita, "Software Architecture Patterns: Layered Architecture," Medium, Available: https://priyalwalpita.medium.com/software-architecture-patterns-layered-architecture-a3b89b71a057. [Accessed: 21-Dec-2024].
+
+[6] Zeeshan, "The Weaknesses and Strengths of Layered Architecture in Software Development," Medium, Available: https://zeeshan01.medium.com/the-weaknesses-and-strengths-of-layered-architecture-in-software-development-81ba1206a17b. [Accessed: 21-Dec-2024].
 
 
 
