@@ -132,26 +132,48 @@ The three layers communicate through REST APIs and database queries to facilitat
 #### 3.3.1 Activity Diagrams
 
 ##### 3.3.1.1 Use Case 2: Personalized and Interactive Recommendation Generation Activity Diagram
+![1](https://github.com/user-attachments/assets/809b0da4-d665-49a9-9e50-7ade8b89b5e7)
+|:--:| 
+| **Figure 1:** Use Case 2: Personalized and Interactive Recommendation Generation Activity Diagram |
+
 
 ##### 3.3.1.2 Use Case 3: Trends Review Activity Diagram
+![2](https://github.com/user-attachments/assets/20274f3f-ff52-45e7-9d09-1ac911b3e9f1)
+|:--:| 
+| **Figure 2:** Use Case 3: Trends Review Activity Diagram |
 
 ##### 3.3.1.3 Use Case 7: Search and Filter Options Activity Diagram
+![3](https://github.com/user-attachments/assets/db1bd2d8-1d83-4b7d-8507-73fd45c048a9)
+|:--:| 
+| **Figure 3:** Use Case 7: Search and Filter Options Activity Diagram |
 
 ##### 3.3.1.4 Use Case 9: Product Comparison Activity Diagram
-
+![4](https://github.com/user-attachments/assets/d429ca42-d370-4893-b868-0d159cd98904)
+|:--:| 
+| **Figure 4:** Use Case 9: Product Comparison Activity Diagram |
 
 
 #### 3.3.2 Sequence Diagrams
 
 ##### 3.3.2.1 Use Case 2: Personalized and Interactive Recommendation Generation Sequence Diagram
+![5](https://github.com/user-attachments/assets/b5a570d2-020c-498c-81d5-addfda7da8d5)
+|:--:| 
+| **Figure 5:** Use Case 2: Personalized and Interactive Recommendation Generation Sequence Diagram |
 
 ##### 3.3.2.2 Use Case 3: Trends Review Sequence Diagram
+![6](https://github.com/user-attachments/assets/4e5dece4-f64a-4ff5-8242-8c4ecb982f26)
+|:--:| 
+| **Figure 6:** Use Case 3: Trends Review Sequence Diagram |
 
 ##### 3.3.2.3 Use Case 7: Search and Filter Options Sequence Diagram
+![7](https://github.com/user-attachments/assets/afe66673-dea3-4b0e-99e6-da7dea2fedbf)
+|:--:| 
+| **Figure 7:** Use Case 7: Search and Filter Options Sequence Diagram |
 
 ##### 3.3.2.4 Use Case 9: Product Comparison Sequence Diagram
-
-
+![8](https://github.com/user-attachments/assets/f1405a4c-23c7-4f12-850e-278ab827f941)
+|:--:| 
+| **Figure 8:** Use Case 9: Product Comparison Sequence Diagram |
 
 
 ## 4. USER INTERFACE DESIGN
