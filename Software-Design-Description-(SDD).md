@@ -178,6 +178,36 @@ The three layers communicate through REST APIs and database queries to facilitat
 
 ## 4. USER INTERFACE DESIGN
 
+### 4.1 User Interface of Profile Page
+![profile](https://github.com/user-attachments/assets/dca2eb8c-15f8-4101-9dea-3d3548374a55)
+|:--:| 
+| **Figure 9:** User Interface of Profile Page |
+
+### 4.2 User Interface of Chatbot Screen
+![chatbot](https://github.com/user-attachments/assets/aad15d51-e3b9-403d-845f-e98b0f6355c6)
+|:--:| 
+| **Figure 10:** User Interface of Chatbot Screen |
+
+### 4.3 User Interface of Personal Recommendations Page 
+![recommendation](https://github.com/user-attachments/assets/bbcbe109-3988-47bd-b2f6-efb8ac3c4a0d)
+|:--:| 
+| **Figure 11:** User Interface of Personal Recommendations Page |
+
+### 4.4 User Interface of Home Page
+![mainpage](https://github.com/user-attachments/assets/1cbd3268-7099-4ce4-beb0-0671475cc366)
+|:--:| 
+| **Figure 12:** User Interface of Home Page |
+
+### 4.5 User Interface of Login Page
+![login](https://github.com/user-attachments/assets/64ffa1ce-93f5-4c17-ac5e-2738c32a1454)
+|:--:| 
+| **Figure 13:** User Interface of Login Page |
+
+### 4.6 User Interface of Trending Page
+![trending](https://github.com/user-attachments/assets/adf81e74-fa93-467a-8033-79ec4a5a2fa3)
+|:--:| 
+| **Figure 14:** User Interface of Trending Page |
+
 
 ## REFERENCES
 
