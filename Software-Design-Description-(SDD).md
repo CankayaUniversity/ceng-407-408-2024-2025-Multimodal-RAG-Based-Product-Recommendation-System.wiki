@@ -178,7 +178,7 @@ The three layers communicate through REST APIs and database queries to facilitat
 
 
 #### 3.3.3 Class Diagram
-![class_diagram](https://github.com/user-attachments/assets/1426f58a-814a-4707-8faf-1a329d067b97)
+![class_diagram](https://github.com/user-attachments/assets/ee89f89e-7517-45b1-8dd6-3cd81f745fc6)
 |:--:| 
 | **Figure 9:** Class Diagram |
 
