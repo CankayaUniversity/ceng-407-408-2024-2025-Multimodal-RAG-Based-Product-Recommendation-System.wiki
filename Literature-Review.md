@@ -33,6 +33,8 @@ A typical Multimodal RAG system comprises two primary components:
 - **Generator:** After retrieval, the generator utilizes the fetched information to produce coherent and contextually enriched responses. Advanced language models such as Llama 3 and Gemini are often used in this role. These models are fine-tuned to handle multimodal inputs, enabling them to generate outputs that seamlessly integrate information from both text and images.
 
 ![multimodal-rag-retrieval-pipeline](https://github.com/user-attachments/assets/21240f2a-baaf-422c-8ef0-88d3a25fcc9f)
+|:--:| 
+| **Figure 1:** Retrieval Pipeline |
 
 
 The interaction between these components operates as follows:
