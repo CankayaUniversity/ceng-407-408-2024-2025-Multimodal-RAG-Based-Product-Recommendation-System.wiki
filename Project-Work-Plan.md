@@ -1,4 +1,4 @@
-# Ceng 407 Project Work Plan
+# Project Work Plan
 
 ![image](https://github.com/user-attachments/assets/c44fec7b-fc45-41f9-9f00-a663e83674c9)
 
