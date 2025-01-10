@@ -22,7 +22,7 @@ sustainability certifications, and trend data, the system creates a comprehensiv
 
 # Contents
 
-- ## [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Ceng-407-Project-Work-Plan)
+- ## [Project Workplan](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Project-Work-Plan)
 - ## [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Literature-Review)
 - ## [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Software-Requirements-Specification-(SRS))
 - ## [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Software-Design-Description-(SDD))
