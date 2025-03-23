@@ -61,7 +61,7 @@ Users are in interaction with the UI on different pages. This functionality is n
 
 # 3. FEATURES NOT TO BE TESTED
 
-Features not included in this testing phase are the non-critical aesthetic aspects of the user interface (e.g., advanced theming and visual customizations) and integration with external third-party services that do not affect the core recommendation functionalities. These components are considered stable and outside the scope of the current testing plan, which focuses on the system’s core functionalities and performance.
+Features not included in this testing phase are the non-critical aesthetic aspects of the user interface, and integration with external third-party services that do not affect the core recommendation functionalities. These components are considered stable and outside the scope of the current testing plan, which focuses on the system’s core functionalities and performance.
 
 
 # 4. ITEM PASS/FAIL CRITERIA
@@ -88,16 +88,16 @@ The testing of the Multimodal RAG-Based Product Recommendation System will be co
 
 ### 6.1.1 Subfeatures to be tested
 
-#### 6.1.1.1 User (UM.AD)
+#### 6.1.1.1 Profile Details (UM.PD)
 This subfeature ensures that users can register, log in, and manage their profiles securely, with proper validation and error handling
 
 ### 6.1.2 Test Cases
 
 | TC ID     | Priority | Scenario Description                                                                 |
 |-----------|----------|--------------------------------------------------------------------------------------|
-| UM.AD.01  | High        | User registers with valid details and successfully logs in.                         |
-| UM.AD.02  | High        | User attempts to log in with an incorrect or blank password, and the system returns an error message. |
-| UM.AD.03  | High        | User attempts to log in with an incorrect or blank email, and the system returns an error message.    |
+| UM.PD.01  | High        | User registers with valid details and successfully logs in.                         |
+| UM.PD.02  | High        | User attempts to log in with an incorrect or blank password, and the system returns an error message. |
+| UM.PD.03  | High        | User attempts to log in with an incorrect or blank email, and the system returns an error message.    |
 
 ## 6.2 Personalized Recommendation Generation (PRG)
 ### 6.2.1 Subfeatures to be tested
@@ -172,35 +172,16 @@ Integrates image uploads with text inputs to refine recommendations.
 | UI.CC.MI.01   | High     | User uploads an image, and the system generates recommendations based on the image context.                  |
 | UI.CC.MI.02   | High     | User sends a combined text and image query, and the system processes them to provide integrated recommendations. |
 
-## 6.7 Personalized Recommendation Generation (UI.PR)
+
+## 6.7 Client-Server Communication (CSC)
 
 ### 6.7.1 Subfeatures to be tested
 
-This feature generates tailored product suggestions by processing multimodal inputs text and images—using a RAG framework. It integrates user preferences and current trends to deliver dynamic recommendations.
-
-#### 6.7.1.1 Text-Based Recommendations (UI.PR.TX)
-Generates recommendations solely from text inputs.
-
-#### 6.7.1.2 Image-Based Recommendations (UI.PR.IMG)
-Processes uploaded images to generate visual recommendations.
-
-### 6.7.2 Test Cases
-
-| TC ID         | Priority | Scenario Description                                                              |
-|---------------|----------|-----------------------------------------------------------------------------------|
-| UI.PR.TX.01   | High     | User enters a valid text query and receives relevant recommendations.            |
-| UI.PR.IMG.01  | High     | User uploads an image and the system returns matching product suggestions.       |
-
-
-## 6.8 Client-Server Communication (CSC)
-
-### 6.8.1 Subfeatures to be tested
-
-#### 6.8.1.1 API Integration (CS.API) 
+#### 6.7.1.1 API Integration (CS.API) 
 
  This feature evaluates the reliability and efficiency of communication between the frontend and backend, including external API calls to AI services for embedding generation and trend analysis.
 
-### 6.8.2 Test Cases
+### 6.7.2 Test Cases
 
 | TC ID      | Priority | Scenario Description                                                       |
 |------------|----------|-----------------------------------------------------------------------------|
@@ -221,7 +202,7 @@ Processes uploaded images to generate visual recommendations.
 | **Dependency**         | User must be registered and logged in.                                                                   |
 | **Setup**              | Ensure the chatbot interface is loaded and the user is logged in.                                        |
 | **Procedure**          | [A01] Navigate to the chatbot interface.                                                                 |
-|                        | [A02] Enter a valid text query (e.g., "Recommend sustainable cosmetics").                                |
+|                        | [A02] Enter a valid text query.                                |
 |                        | [A03] Click the "Submit" button or wait for the system to process the query.                             |
 |                        | [A04] Verify that the system displays personalized recommendations based on the query.                   |
 |                        | [V01] Observe accurate and relevant recommendations.                                                    |
@@ -250,7 +231,7 @@ Processes uploaded images to generate visual recommendations.
 
 | **TC_ID**              | TR.RT.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that users can filter trend data by category (e.g., fashion, cosmetics).                          |
+| **Purpose**            | Verify that users can filter trend data by category.                          |
 | **Priority**           | High                                                                                                     |
 | **Estimated Time Needed** | 8 Seconds                                                                                            |
 | **Dependency**         | Trend categories must be predefined.                                                                     |
@@ -306,9 +287,9 @@ Processes uploaded images to generate visual recommendations.
 | **Cleanup**            | Clear session data.                                                                                         |
 
 
-## 7.7 UI.PR.TX.01
+## 7.7 PRG.TX.01 
 
-| **TC_ID**              | UI.PR.TX.01                                                                                                 |
+| **TC_ID**              | PRG.TX.01                                                                                                  |
 |------------------------|------------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the recommendation engine adapts to user preferences stored in the system.                     |
 | **Priority**           | High                                                                                                       |
@@ -380,51 +361,24 @@ Processes uploaded images to generate visual recommendations.
 |                        | [V01] Ensure that the response is accurate, complete, and returns a 200 HTTP status code.                   |
 | **Cleanup**            | Remove uploaded test images from the system.                                                               |
 
-## 7.12 UI.PR.TX.01
 
-| **TC_ID**              | UI.PR.TX.01                                                                                                 |
-|------------------------|------------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that the API processes text queries and generates tailored recommendations using the RAG framework.   |
-| **Priority**           | High                                                                                                       |
-| **Estimated Time Needed** | 15 Seconds                                                                                                |
-| **Dependency**         | Recommendation engine must be functional.                                                                  |
-| **Setup**              | Ensure the recommendation engine is active and has access to the product database.                         |
-| **Procedure**          | [A01] Submit a valid text query to the recommendation API.                                                  |
-|                        | [A02] Verify the relevance of the returned recommendations.                                                 |
-|                        | [V01] Confirm the output matches the query intent and requirements.                                         |
-| **Cleanup**            | None.                                                                                                      |
+## 7.12 UM.PD.01
 
-## 7.13 UI.PR.IMG.01
-
-| **TC_ID**              | UI.PR.IMG.01                                                                                                 |
-|------------------------|------------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that the API generates accurate recommendations based on uploaded images.                             |
-| **Priority**           | High                                                                                                       |
-| **Estimated Time Needed** | 15 Seconds                                                                                                |
-| **Dependency**         | Image recognition and recommendation systems must be operational.                                          |
-| **Setup**              | Ensure the backend services for image analysis are active.                                                  |
-| **Procedure**          | [A01] Upload a test image through the recommendation API.                                                   |
-|                        | [A02] Observe the recommendations returned.                                                                 |
-|                        | [V01] Verify that the results are relevant and accurate.                                                    |
-| **Cleanup**            | Delete test data from the system.                                                                           |
-
-## 7.14 UM.AD.01
-
-| **TC_ID**              | UM.AD.01                                                                                                 |
+| **TC_ID**              | UM.PD.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the user registration API enforces input validation.                                          |
 | **Priority**           | Medium                                                                                                     |
 | **Estimated Time Needed** | 10 Seconds                                                                                                  |
 | **Dependency**         | User validation logic must be implemented.                                                                |
 | **Setup**              | Ensure the user registration API endpoint is live.                                                       |
-| **Procedure**          | [A01] Submit an invalid POST request (e.g., missing required fields like email or password).               |
+| **Procedure**          | [A01] Submit an invalid POST request.               |
 |                        | [A02] Verify that the API returns a 400 HTTP status code and appropriate validation errors.                |
 |                        | [V01] Repeat with valid inputs and confirm successful registration.                                        |
 | **Cleanup**            | Delete test user data.                                                                                   |
 
 
 
-## 7.15 TR.RT.02
+## 7.13 TR.RT.02
 
 | **TC_ID**              | TR.RT.02                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -438,7 +392,8 @@ Processes uploaded images to generate visual recommendations.
 |                        | [V01] Confirm that the response returns a 200 HTTP status code.                                           |
 | **Cleanup**            | None.                                                                                                      |
 
-## 7.16 SFO.MC.01
+
+## 7.14 SFO.MC.01
 
 | **TC_ID**              | SFO.MC.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
