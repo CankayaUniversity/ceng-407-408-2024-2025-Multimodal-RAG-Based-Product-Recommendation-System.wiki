@@ -192,28 +192,15 @@ Processes uploaded images to generate visual recommendations.
 | UI.PR.IMG.01  | High     | User uploads an image and the system returns matching product suggestions.       |
 
 
-## 6.8 Search and Filter Options (UI.SF)
+## 6.8 Client-Server Communication (CSC)
 
 ### 6.8.1 Subfeatures to be tested
 
-This feature allows users to search and filter products using multiple criteria such as price, color, style, category, sustainability metrics, and fabric type, ensuring efficient product discovery.
-
-### 6.8.2 Test Cases
-
-| TC ID      | Priority | Scenario Description                                                                   |
-|------------|----------|------------------------------------------------------------------------------------------|
-| UI.SF.01   | High     | User enters multiple search criteria and system displays filtered product listings.     |
-| UI.SF.02   | Medium   | System shows a 'No Results Found' message when criteria yield no matches.               |
-
-## 6.9 Client-Server Communication (CSC)
-
-### 6.9.1 Subfeatures to be tested
-
-#### 6.9.1.1 API Integration (CS.API) 
+#### 6.8.1.1 API Integration (CS.API) 
 
  This feature evaluates the reliability and efficiency of communication between the frontend and backend, including external API calls to AI services for embedding generation and trend analysis.
 
-### 6.9.2 Test Cases
+### 6.8.2 Test Cases
 
 | TC ID      | Priority | Scenario Description                                                       |
 |------------|----------|-----------------------------------------------------------------------------|
@@ -288,22 +275,8 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Confirm that the recommendations consider both the text and image context.                            |
 | **Cleanup**            | Remove the conversation.                                                                                    |
 
-## 7.5 UI.SF.01
 
-| **TC_ID**              | UI.SF.01                                                                                                 |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that users can navigate through multiple pages of search results.                                  |
-| **Priority**           | Medium                                                                                                     |
-| **Estimated Time Needed** | 5 Seconds                                                                                                |
-| **Dependency**         | Pagination logic must be implemented.                                                                     |
-| **Setup**              | Populate the search database with sufficient data.                                                        |
-| **Procedure**          | [A01] Perform a search query with numerous results.                                                       |
-|                        | [A02] Navigate to the second page of results.                                                              |
-|                        | [V01] Verify that the correct results appear.                                                              |
-|                        | [V02] Check navigation to the first and last pages.                                                        |
-| **Cleanup**            | None.                                                                                                      |
-
-## 7.6 UI.CC.IC.01
+## 7.5 UI.CC.IC.01
 
 | **TC_ID**              | UI.CC.IC.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -318,7 +291,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Verify that the recommendations closely match the input query.                                        |
 | **Cleanup**            | Log out of the chatbot session.                                                                             |
 
-## 7.7 UI.CC.IC.02
+## 7.6 UI.CC.IC.02
 
 | **TC_ID**              | UI.CC.IC.02                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -333,7 +306,7 @@ This feature allows users to search and filter products using multiple criteria 
 | **Cleanup**            | Clear session data.                                                                                         |
 
 
-## 7.8 UI.PR.TX.01
+## 7.7 UI.PR.TX.01
 
 | **TC_ID**              | UI.PR.TX.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -347,7 +320,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Verify that the recommendations reflect the preferences.                                              |
 | **Cleanup**            | None.                                                                                                      |
 
-## 7.9 SFO.MC.01
+## 7.8 SFO.MC.01
 
 | **TC_ID**              | SFO.MC.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -363,7 +336,7 @@ This feature allows users to search and filter products using multiple criteria 
 
 
 
-## 7.10 TR.RT.01
+## 7.9 TR.RT.01
 
 | **TC_ID**              | TR.RT.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -378,7 +351,7 @@ This feature allows users to search and filter products using multiple criteria 
 | **Cleanup**            | None.                                                                                                      |
 
 
-## 7.11 UI.CC.IC.01
+## 7.10 UI.CC.IC.01
 
 | **TC_ID**              | UI.CC.IC.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -393,7 +366,7 @@ This feature allows users to search and filter products using multiple criteria 
 | **Cleanup**            | Clear test data if required.                                                                                |
 
 
-## 7.12 UI.CC.MI.01
+## 7.11 UI.CC.MI.01
 
 | **TC_ID**              | UI.CC.MI.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -407,7 +380,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Ensure that the response is accurate, complete, and returns a 200 HTTP status code.                   |
 | **Cleanup**            | Remove uploaded test images from the system.                                                               |
 
-## 7.13 UI.PR.TX.01
+## 7.12 UI.PR.TX.01
 
 | **TC_ID**              | UI.PR.TX.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -421,7 +394,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Confirm the output matches the query intent and requirements.                                         |
 | **Cleanup**            | None.                                                                                                      |
 
-## 7.14 UI.PR.IMG.01
+## 7.13 UI.PR.IMG.01
 
 | **TC_ID**              | UI.PR.IMG.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -435,7 +408,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Verify that the results are relevant and accurate.                                                    |
 | **Cleanup**            | Delete test data from the system.                                                                           |
 
-## 7.15 UM.AD.01
+## 7.14 UM.AD.01
 
 | **TC_ID**              | UM.AD.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -451,7 +424,7 @@ This feature allows users to search and filter products using multiple criteria 
 
 
 
-## 7.16 TR.RT.02
+## 7.15 TR.RT.02
 
 | **TC_ID**              | TR.RT.02                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -465,7 +438,7 @@ This feature allows users to search and filter products using multiple criteria 
 |                        | [V01] Confirm that the response returns a 200 HTTP status code.                                           |
 | **Cleanup**            | None.                                                                                                      |
 
-## 7.17 SFO.MC.01
+## 7.16 SFO.MC.01
 
 | **TC_ID**              | SFO.MC.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
