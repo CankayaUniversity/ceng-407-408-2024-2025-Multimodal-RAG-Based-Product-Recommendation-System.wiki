@@ -56,7 +56,7 @@ Users can search for and filter products based on various criteria such as price
 Users can compare multiple products using different attributes. This feature supports informed decision-making by presenting a clear comparison. Testing will check the correctness and clarity of the comparison output.
 
 ### **UI Interactions (UI):**
-
+Users are in interaction with the UI on different pages. This functionality is necessary to ease the navigation and enhance user experience. Testing will focus on the general look of the interactions user has with the UI.
 
 
 # 3. FEATURES NOT TO BE TESTED
