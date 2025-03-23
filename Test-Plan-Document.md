@@ -35,17 +35,17 @@ The scope of this document includes the implementation and validation of the RAG
 
 This feature enables users to interact with the system using natural language through a chatbot interface. It supports both text and image inputs, providing personalized recommendations and contextual insights. Testing will focus on response accuracy, speed, and user satisfaction.
 
-### **User Management (AU):**
+### **User Management (UM):**
 
- This functionality covers secure user registration and account creation. It ensures that new users can successfully sign up, and log out with proper validation and error handling for duplicate entries or invalid data. The tests will verify data integrity and the overall registration process.
+This functionality covers secure user registration and account creation. It ensures that new users can successfully sign up, and log out with proper validation and error handling for duplicate entries or invalid data. The tests will verify data integrity and the overall registration process.
 
 ### **Personalized Recommendation Generation (PRG):**
 
- The system generates tailored product suggestions by processing multimodal inputs (text and images) using an RAG framework. This feature integrates user preferences and real-time trend data to deliver relevant recommendations. Testing will assess the relevance, timeliness, and personalization of the generated recommendations.
+The system generates tailored product suggestions by processing multimodal inputs (text and images) using an RAG framework. This feature integrates user preferences and real-time trend data to deliver relevant recommendations. Testing will assess the relevance, timeliness, and personalization of the generated recommendations.
 
 ### **Trends Review (TR):**
 
- This feature aggregates real-time fashion and cosmetic trends from external data sources and displays them to users. It is crucial to provide updated market insights that influence product recommendations. Tests will validate the accuracy and freshness of the trend data displayed
+This feature aggregates real-time fashion and cosmetic trends from external data sources and displays them to users. It is crucial to provide updated market insights that influence product recommendations. Tests will validate the accuracy and freshness of the trend data displayed
 
 ### **Search and Filter Options (SFO):**
 
@@ -53,7 +53,10 @@ Users can search for and filter products based on various criteria such as price
 
 ### **Product Comparison (PC):**
 
- Users can compare multiple products using different attributes. This feature supports informed decision-making by presenting a clear comparison. Testing will check the correctness and clarity of the comparison output.
+Users can compare multiple products using different attributes. This feature supports informed decision-making by presenting a clear comparison. Testing will check the correctness and clarity of the comparison output.
+
+### **UI Interactions (UI):**
+
 
 
 # 3. FEATURES NOT TO BE TESTED
@@ -76,6 +79,7 @@ The testing of the Multimodal RAG-Based Product Recommendation System will be co
 
 # 5. REFERENCES 
 [1] [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Software-Requirements-Specification-(SRS))
+
 [2] [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Software-Design-Description-(SDD))
 
 # 6.TEST DESIGN SPECIFICATIONS
@@ -201,7 +205,7 @@ This feature allows users to search and filter products using multiple criteria 
 | UI.SF.01   | High     | User enters multiple search criteria and system displays filtered product listings.     |
 | UI.SF.02   | Medium   | System shows a 'No Results Found' message when criteria yield no matches.               |
 
-## 6.9 Client-Server Communication
+## 6.9 Client-Server Communication (CSC)
 
 ### 6.9.1 Subfeatures to be tested
 
