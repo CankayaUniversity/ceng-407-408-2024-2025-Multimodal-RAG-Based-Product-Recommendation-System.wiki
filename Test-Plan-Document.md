@@ -192,24 +192,8 @@ Integrates image uploads with text inputs to refine recommendations.
 
 # 7. Detailed Test Cases
 
-## 7.1 PRG.TX.01
 
-| **TC_ID**              | PRG.TX.01                                                                                                |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that a registered user can enter a valid text query in the chatbot and receive personalized recommendations. |
-| **Priority**           | High                                                                                                     |
-| **Estimated Time Needed** | 10 Seconds                                                                                            |
-| **Dependency**         | User must be registered and logged in.                                                                   |
-| **Setup**              | Ensure the chatbot interface is loaded and the user is logged in.                                        |
-| **Procedure**          | [A01] Navigate to the chatbot interface.                                                                 |
-|                        | [A02] Enter a valid text query.                                |
-|                        | [A03] Click the "Submit" button or wait for the system to process the query.                             |
-|                        | [A04] Verify that the system displays personalized recommendations based on the query.                   |
-|                        | [V01] Observe accurate and relevant recommendations.                                                    |
-| **Cleanup**            | Log out and clear any session data if needed.                                                            |
-                       
-
-## 7.2 PRG.IMG.01
+## 7.1 PRG.IMG.01
 
 | **TC_ID**              | PRG.IMG.01                                                                                               |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -227,22 +211,8 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | Remove the uploaded image from the session and log out.                                                  |
 
 
-## 7.3 TR.RT.01
 
-| **TC_ID**              | TR.RT.01                                                                                                 |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that users can filter trend data by category.                          |
-| **Priority**           | High                                                                                                     |
-| **Estimated Time Needed** | 8 Seconds                                                                                            |
-| **Dependency**         | Trend categories must be predefined.                                                                     |
-| **Setup**              | Ensure the trends page is loaded.                                                                        |
-| **Procedure**          | [A01] Navigate to the trends page.                                                                       |
-|                        | [A02] Select a category filter.                                                                          |
-|                        | [A03] Verify that the displayed trends belong to the selected category.                                  |
-| **Cleanup**            | Reset the filters.                                                                                       |
-
-
-## 7.4 UI.CC.MI.02
+## 7.2 UI.CC.MI.02
 
 | **TC_ID**              | UI.CC.MI.02                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -257,7 +227,7 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | Remove the conversation.                                                                                    |
 
 
-## 7.5 UI.CC.IC.01
+## 7.3 UI.CC.IC.01
 
 | **TC_ID**              | UI.CC.IC.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -272,12 +242,12 @@ Integrates image uploads with text inputs to refine recommendations.
 |                        | [V01] Verify that the recommendations closely match the input query.                                        |
 | **Cleanup**            | Log out of the chatbot session.                                                                             |
 
-## 7.6 UI.CC.IC.02
+## 7.4 UI.CC.IC.02
 
 | **TC_ID**              | UI.CC.IC.02                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the chatbot gracefully handles invalid or unsupported queries, or when the input query is ambiguous. |
-| **Priority**           | Medium                                                                                                     |
+| **Priority**           | Medium                                                                                                    |
 | **Estimated Time Needed** | 7 Seconds                                                                                                |
 | **Dependency**         | Error-handling mechanisms must be active.                                                                  |
 | **Setup**              | Ensure the chatbot interface is accessible.                                                                |
@@ -287,7 +257,7 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | Clear session data.                                                                                         |
 
 
-## 7.7 PRG.TX.01 
+## 7.5 PRG.TX.01 
 
 | **TC_ID**              | PRG.TX.01                                                                                                  |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -301,7 +271,7 @@ Integrates image uploads with text inputs to refine recommendations.
 |                        | [V01] Verify that the recommendations reflect the preferences.                                              |
 | **Cleanup**            | None.                                                                                                      |
 
-## 7.8 SFO.MC.01
+## 7.6 SFO.MC.01
 
 | **TC_ID**              | SFO.MC.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -317,7 +287,7 @@ Integrates image uploads with text inputs to refine recommendations.
 
 
 
-## 7.9 TR.RT.01
+## 7.7 TR.RT.01
 
 | **TC_ID**              | TR.RT.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -332,22 +302,10 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | None.                                                                                                      |
 
 
-## 7.10 UI.CC.IC.01
-
-| **TC_ID**              | UI.CC.IC.01                                                                                                 |
-|------------------------|------------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that the chatbot API processes text queries accurately and returns personalized recommendations.    |
-| **Priority**           | High                                                                                                       |
-| **Estimated Time Needed** | 10 Seconds                                                                                                |
-| **Dependency**         | Chatbot API must be running and accessible.                                                                |
-| **Setup**              | Ensure the backend API is deployed and the database contains test user data.                                |
-| **Procedure**          | [A01] Send a POST request to the chatbot API endpoint with a valid text query.                               |
-|                        | [A02] Observe the API response.                                                                             |
-|                        | [V01] Verify that the response includes valid recommendations and a 200 HTTP status code.                   |
-| **Cleanup**            | Clear test data if required.                                                                                |
+                                                                              
 
 
-## 7.11 UI.CC.MI.01
+## 7.8 UI.CC.MI.01
 
 | **TC_ID**              | UI.CC.MI.01                                                                                                 |
 |------------------------|------------------------------------------------------------------------------------------------------------|
@@ -362,12 +320,12 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | Remove uploaded test images from the system.                                                               |
 
 
-## 7.12 UM.PD.01
+## 7.9 UM.PD.01
 
 | **TC_ID**              | UM.PD.01                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the user registration API enforces input validation.                                          |
-| **Priority**           | Medium                                                                                                     |
+| **Priority**           | High                                                                                                     |
 | **Estimated Time Needed** | 10 Seconds                                                                                                  |
 | **Dependency**         | User validation logic must be implemented.                                                                |
 | **Setup**              | Ensure the user registration API endpoint is live.                                                       |
@@ -378,7 +336,7 @@ Integrates image uploads with text inputs to refine recommendations.
 
 
 
-## 7.13 TR.RT.02
+## 7.10 TR.RT.02
 
 | **TC_ID**              | TR.RT.02                                                                                                 |
 |------------------------|----------------------------------------------------------------------------------------------------------|
@@ -393,16 +351,29 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Cleanup**            | None.                                                                                                      |
 
 
-## 7.14 SFO.MC.01
+## 7.11 PRG.IMG.02
 
-| **TC_ID**              | SFO.MC.01                                                                                                 |
-|------------------------|----------------------------------------------------------------------------------------------------------|
-| **Purpose**            | Verify that the API supports multiple filter criteria for product searches.                               |
-| **Priority**           | High                                                                                                       |
-| **Estimated Time Needed** | 10 Seconds                                                                                                |
-| **Dependency**         | Product search filters must be implemented.                                                               |
-| **Setup**              | Populate the product database with test data.                                                             |
-| **Procedure**          | [A01] Send a GET request to the search API with multiple filter parameters.                               |
-|                        | [A02] Verify that the results match the applied filters.                                                  |
-|                        | [V01] Ensure that the results are accurate and sorted correctly.                                           |
-| **Cleanup**            | None.                                                                                                      |
+| **TC_ID**              | PRG.IMG.02                                                                                                 |
+|------------------------|------------------------------------------------------------------------------------------------------------|
+| **Purpose**            | Verify that the system processes irrelevant image uploads and still returns matching product suggestions based on visual features. |
+| **Priority**           | Medium                                                                                                     |
+| **Estimated Time Needed** | 20 seconds                                                                                                |
+| **Dependency**         | Image recognition and recommendation engine must be operational.                                          |
+| **Setup**              | Ensure that the recommendation API is functional and a sample set of product data is available in the database. |
+| **Procedure**          | [A01] Upload an image that is irrelevant to the product database (e.g., a picture of a tree or scenery). <br> [A02] Submit the image to the system via the image-based recommendation API. <br> [A03] Observe the system's handling of the image and the generated recommendations. <br> [V01] Verify that the recommendations align with recognizable visual features (e.g., colors, shapes) even if the image context is unrelated to the product catalog. |
+| **Cleanup**            | Delete any cached or temporary data related to the test image.                                             |
+
+
+## 7.12 CS.API.03
+
+| **TC_ID**              | CS.API.03                                                                                                   |
+|------------------------|-------------------------------------------------------------------------------------------------------------|
+| **Purpose**            | Verify that the system can create and retrieve embeddings using AI services from external API calls.        |
+| **Priority**           | High                                                                                                        |
+| **Estimated Time Needed** | 15 Minutes                                                                                                |
+| **Dependency**         | External AI services (e.g., OpenAI, Hugging Face) must be operational and accessible.                       |
+| **Setup**              | Ensure that API credentials for external AI services are configured correctly. Confirm that the system has an active connection to the external APIs. |
+| **Procedure**          | [A01] Send a POST request to the external AI service with a valid input (e.g., text data for embedding generation). <br> [A02] Observe the response and verify the generated embedding (e.g., vector format). <br> [A03] Store the retrieved embedding in the local database or memory. <br> [A04] Send a subsequent GET request to retrieve the embedding based on a unique identifier. <br> [A05] Verify that the retrieved embedding matches the originally generated embedding.  <br> [V01] Confirm that the embedding creation process completes successfully with a 200 HTTP status code. <br> [V02] Ensure that embeddings are retrieved accurately without data loss or corruption. |
+| **Cleanup**            | Clear any test embeddings or temporary files created during the test from the local system and external service. |
+
+
