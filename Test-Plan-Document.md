@@ -357,7 +357,7 @@ Integrates image uploads with text inputs to refine recommendations.
 |------------------------|------------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the system processes irrelevant image uploads and still returns matching product suggestions based on visual features. |
 | **Priority**           | Medium                                                                                                     |
-| **Estimated Time Needed** | 20 seconds                                                                                                |
+| **Estimated Time Needed** | 20 Seconds                                                                                                |
 | **Dependency**         | Image recognition and recommendation engine must be operational.                                          |
 | **Setup**              | Ensure that the recommendation API is functional and a sample set of product data is available in the database. |
 | **Procedure**          | [A01] Upload an image that is irrelevant to the product database (e.g., a picture of a tree or scenery). <br> [A02] Submit the image to the system via the image-based recommendation API. <br> [A03] Observe the system's handling of the image and the generated recommendations. <br> [V01] Verify that the recommendations align with recognizable visual features (e.g., colors, shapes) even if the image context is unrelated to the product catalog. |
@@ -370,7 +370,7 @@ Integrates image uploads with text inputs to refine recommendations.
 |------------------------|-------------------------------------------------------------------------------------------------------------|
 | **Purpose**            | Verify that the system can create and retrieve embeddings using AI services from external API calls.        |
 | **Priority**           | High                                                                                                        |
-| **Estimated Time Needed** | 15 Minutes                                                                                                |
+| **Estimated Time Needed** | 30 Seconds                                                                                                |
 | **Dependency**         | External AI services (e.g., OpenAI, Hugging Face) must be operational and accessible.                       |
 | **Setup**              | Ensure that API credentials for external AI services are configured correctly. Confirm that the system has an active connection to the external APIs. |
 | **Procedure**          | [A01] Send a POST request to the external AI service with a valid input (e.g., text data for embedding generation). <br> [A02] Observe the response and verify the generated embedding (e.g., vector format). <br> [A03] Store the retrieved embedding in the local database or memory. <br> [A04] Send a subsequent GET request to retrieve the embedding based on a unique identifier. <br> [A05] Verify that the retrieved embedding matches the originally generated embedding.  <br> [V01] Confirm that the embedding creation process completes successfully with a 200 HTTP status code. <br> [V02] Ensure that embeddings are retrieved accurately without data loss or corruption. |
