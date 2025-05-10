@@ -29,4 +29,5 @@ sustainability certifications, and trend data, the system creates a comprehensiv
 - ## [Test Plan Document](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/Test-Plan-Document)
 - ## [Project Website](https://multimodalrecomendation.wordpress.com/)
 - ## [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/blob/main/documents/Project_Report.pdf)
+- ## [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/User-Manual)
 
