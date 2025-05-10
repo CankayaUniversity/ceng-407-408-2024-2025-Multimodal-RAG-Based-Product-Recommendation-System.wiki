@@ -376,4 +376,30 @@ Integrates image uploads with text inputs to refine recommendations.
 | **Procedure**          | [A01] Send a POST request to the external AI service with a valid input. <br> [A02] Observe the response and verify the generated embedding. <br> [A03] Store the retrieved embedding in the local database or memory. <br> [A04] Send a subsequent GET request to retrieve the embedding based on a unique identifier. <br> [A05] Verify that the retrieved embedding matches the originally generated embedding.  <br> [V01] Confirm that the embedding creation process completes successfully with a 200 HTTP status code. <br> [V02] Ensure that embeddings are retrieved accurately without data loss or corruption. |
 | **Cleanup**            | Clear any test embeddings or temporary files created during the test from the local system and external service. |
 
+# Test Results 
+
+| TC ID        | Feature/Subfeature                            | Description                                                             | Result |
+|--------------|-----------------------------------------------|-------------------------------------------------------------------------|--------|
+| UM.PD.01     | User Management - Profile Details             | Register with valid and invalid inputs                                  | Pass   |
+| UM.PD.02     | User Management - Profile Details             | Login with invalid or blank password                                    | Pass   |
+| UM.PD.03     | User Management - Profile Details             | Login with invalid or blank email                                       | Pass   |
+| PRG.TX.01    | Text-Based Recommendations                    | Valid text query with personalized response                             | Pass   |
+| PRG.TX.02    | Text-Based Recommendations                    | Irrelevant text query with proper system response                       | Pass   |
+| PRG.IMG.01   | Image-Based Recommendations                   | Upload image and receive relevant recommendations                       | Pass   |
+| PRG.IMG.02   | Image-Based Recommendations                   | Irrelevant image processed with matching suggestions                    | Pass   |
+| TR.RT.01     | Real-Time Trend Analysis                      | User sees up-to-date trend data                                         | Pass   |
+| TR.RT.02     | Real-Time Trend Analysis                      | System refreshes and updates trend data                                | Pass   |
+| SFO.MC.01    | Multi-Criteria Search                         | Accurate filtering using multiple criteria                              | Pass   |
+| SFO.MC.02    | Multi-Criteria Search                         | Displays "No Results Found" appropriately                              | Pass   |
+| PC.CV.01     | Product Comparison View                       | Compare products with attributes                                        | Pass   |
+| PC.CV.02     | Product Comparison View                       | Warning for incomplete comparison data                                  | Pass   |
+| UI.CC.IC.01  | Interactive Chat                              | Valid text query returns relevant recommendations                       | Pass   |
+| UI.CC.IC.02  | Interactive Chat                              | Ambiguous query handled gracefully                                     | Pass   |
+| UI.CC.MI.01  | Multimodal Interaction                        | Image processed correctly through chatbot API                           | Pass   |
+| UI.CC.MI.02  | Multimodal Interaction                        | Combined image and text query processed properly                        | Pass   |
+| CS.API.01    | API Integration - Trends                      | Retrieves trend data and integrates into recommendations                | Pass   |
+| CS.API.02    | API Integration - Latency                     | Handles slow responses without affecting UX                             | Pass   |
+| CS.API.03    | API Integration - Embeddings                  | Creates and retrieves embeddings accurately                             | Pass   |
+
+
 
