@@ -31,4 +31,6 @@ sustainability certifications, and trend data, the system creates a comprehensiv
 - ## [Project Report 407](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/blob/main/documents/Project_Report_407.pdf)
 - ## [Project Report 408](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/blob/main/documents/Project_Report_408.pdf)
 - ## [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/wiki/User-Manual)
+- ## [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2024-2025-Multimodal-RAG-Based-Product-Recommendation-System/blob/main/documents/Project_Poster.pdf)
+
 
