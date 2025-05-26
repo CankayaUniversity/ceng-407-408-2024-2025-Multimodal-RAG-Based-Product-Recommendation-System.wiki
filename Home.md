@@ -16,7 +16,7 @@ sustainability certifications, and trend data, the system creates a comprehensiv
 <br>
 
 ## Advisor
-- Dr. Serdar Arslan
+- Assist. Prof. Dr. Serdar Arslan
 
 <br>
 
